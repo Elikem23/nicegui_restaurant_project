@@ -15,11 +15,11 @@ def gallery():
 
     with ui.row().classes("w-full item-end justify-evenly "):
         ui.image("./assets/discovery1.jpg").classes(
-            "w-[400px] h-[400px] shadow-xl rounded-lg"
+            "w-[400px] h-[300px] shadow-xl rounded-lg"
         )
         ui.image("./assets/discovery2.jpg").classes(
-            "w-[400px] h-[400px] shadow-xl rounded-lg"
+            "w-[400px] h-[300px] shadow-xl rounded-lg"
         )
         ui.image("./assets/mug.jpg").classes(
-            "w-[400px] h-[400px]  shadow-xl rounded-lg"
+            "w-[400px] h-[300px]  shadow-xl rounded-lg"
         )
